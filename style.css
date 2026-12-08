@@ -116,9 +116,13 @@ body:has(> .header) .hero{min-height:680px}
 }
 
 
-/* Ajustes finais para navegação ampliada e entrevista */
-.interview-status{padding:14px 16px;background:#f4ead6;border-left:3px solid #b88b3d;color:#57472d;font-size:12px;line-height:1.65}
-.interview-status strong{color:#57472d}
+/* Ajustes finais para navegação ampliada e análise de notícias */
+.news-analysis{margin:26px 0;padding:30px 32px;background:#fff;border:1px solid rgba(24,56,43,.12);border-radius:16px;box-shadow:0 12px 32px rgba(24,56,43,.055)}
+.news-analysis h3{max-width:850px;margin:10px 0 18px;color:#18382b;font-family:inherit;font-size:clamp(21px,2.4vw,29px);line-height:1.25}
+.news-analysis p{max-width:900px;color:#4d5b52;font-size:15px;line-height:1.85}
+.news-kicker{color:#98743b;font-size:10px;font-weight:800;letter-spacing:.13em}
+.news-reading{margin:22px 0;padding:16px 18px;background:#f4f1e9;border-left:3px solid #b88b3d;border-radius:0 8px 8px 0}
+.news-analysis .text-link{display:inline-block;margin-top:8px;color:#1c5a3e;font-weight:750;text-decoration:underline;text-underline-offset:4px}
 .footer-school .school-logo{width:auto;height:auto;max-width:200px;max-height:66px;object-fit:contain}
 @media(max-width:1120px){
  .header{height:78px}
@@ -132,5 +136,6 @@ body:has(> .header) .hero{min-height:680px}
 @media(max-width:760px){
  .header{height:74px}
  .nav{top:74px}
- .interview{padding:22px}
+ .news-analysis{padding:22px 19px;margin:20px 0}
+ .news-analysis p{font-size:14px}
 }
