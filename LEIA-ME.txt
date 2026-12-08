@@ -1,21 +1,26 @@
 CARLOS CHAGAS — DO CAMPO À CHINA
 
 COMO ABRIR
-1. Extraia todos os arquivos do ZIP para a mesma pasta.
-2. Abra index.html no navegador.
-3. Use o menu para navegar pelas quatro páginas.
+1. Abra index.html no navegador ou publique a pasta em sua hospedagem.
+2. Use o menu para navegar pelas cinco páginas.
 
-ARQUIVOS
-- index.html: apresentação e visão geral.
-- como-funciona.html: frigorífico habilitado, SIF, etapas, rebanho e exportações.
+PÁGINAS
+- index.html: apresentação do tema e indicadores.
+- como-funciona.html: habilitação, inspeção, cadeia produtiva, rebanho e exportações.
 - beneficios.html: oportunidades, patrimônio material e imaterial, Folia de Reis e riscos.
-- fontes.html: referências, modelo de entrevista, conclusão e checklist.
-- style.css: identidade visual e responsividade.
-- script.js: menu para dispositivos móveis.
+- territorio.html: contexto territorial e relações entre as escalas local, regional e internacional.
+- fontes.html: referências, entrevista e conclusão.
+
+PERSONALIZAÇÃO DA LOGO
+Coloque a imagem da escola em uma pasta chamada img, na raiz do site, com o nome logo-escola.png. O espaço já está reservado no rodapé de todas as páginas.
+
+CRÉDITO DO ALUNO
+Anne Vitória — Instagram: https://www.instagram.com/anne.vitoriaps/
+
+TECNOLOGIA
+HTML semântico, CSS e JavaScript separados, navegação responsiva, metadados básicos de SEO e animações de entrada com respeito à preferência por movimento reduzido.
 
 OBSERVAÇÕES
-- O site mantém as informações e ressalvas fornecidas na pesquisa.
-- A entrevista é um modelo em branco e precisa ser preenchida após conversar com uma pessoa real.
-- Os links de referências levam a páginas institucionais/sistemas das fontes. Em alguns casos, será necessário localizar a notícia ou documento pelo título indicado.
-- O site usa uma composição visual em CSS, sem depender de imagens externas ou de programas adicionais.
-- As fontes Google são opcionais; sem internet, o navegador usa fontes locais.
+- A entrevista é um modelo em branco e deve ser preenchida após conversar com uma pessoa real.
+- Os dados e suas ressalvas metodológicas foram mantidos conforme a pesquisa.
+- O espaço da logo espera o arquivo da escola; não substitua por uma marca inventada.
