@@ -1,0 +1,21 @@
+CARLOS CHAGAS — DO CAMPO À CHINA
+
+COMO ABRIR
+1. Extraia todos os arquivos do ZIP para a mesma pasta.
+2. Abra index.html no navegador.
+3. Use o menu para navegar pelas quatro páginas.
+
+ARQUIVOS
+- index.html: apresentação e visão geral.
+- como-funciona.html: frigorífico habilitado, SIF, etapas, rebanho e exportações.
+- beneficios.html: oportunidades, patrimônio material e imaterial, Folia de Reis e riscos.
+- fontes.html: referências, modelo de entrevista, conclusão e checklist.
+- style.css: identidade visual e responsividade.
+- script.js: menu para dispositivos móveis.
+
+OBSERVAÇÕES
+- O site mantém as informações e ressalvas fornecidas na pesquisa.
+- A entrevista é um modelo em branco e precisa ser preenchida após conversar com uma pessoa real.
+- Os links de referências levam a páginas institucionais/sistemas das fontes. Em alguns casos, será necessário localizar a notícia ou documento pelo título indicado.
+- O site usa uma composição visual em CSS, sem depender de imagens externas ou de programas adicionais.
+- As fontes Google são opcionais; sem internet, o navegador usa fontes locais.
