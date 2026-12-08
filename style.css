@@ -139,3 +139,112 @@ body:has(> .header) .hero{min-height:680px}
  .news-analysis{padding:22px 19px;margin:20px 0}
  .news-analysis p{font-size:14px}
 }
+
+
+/* DIREÇÃO VISUAL FINAL — cabeçalho e rodapé institucionais */
+.header{
+  height:82px;
+  background:#142b21;
+  color:#f7f5ee;
+  border-bottom:1px solid rgba(220,190,122,.22);
+  box-shadow:0 5px 22px rgba(10,25,18,.12);
+}
+.header-in{width:min(1380px,calc(100% - 8vw));gap:34px}
+.brand{gap:13px}
+.brand-mark{
+  width:44px;height:44px;border:1px solid rgba(218,187,119,.65);
+  border-radius:50%;background:transparent;color:#dfc17d;
+  font:700 13px var(--display);letter-spacing:.08em;
+}
+.brand strong{font-size:18px;letter-spacing:-.045em}
+.brand small{font-size:8px;letter-spacing:2.4px;color:#bdc9bf}
+.nav{gap:clamp(13px,1.65vw,25px)}
+.nav a{
+  color:#d0d9d1;font-size:11px;font-weight:600;
+  letter-spacing:0;transition:color .2s ease;
+}
+.nav a:hover,.nav a.active{color:#e4c77e}
+.nav a.active:after{height:2px;bottom:0;background:#d6b56d}
+.menu{border:1px solid rgba(255,255,255,.35);color:#f7f5ee;border-radius:2px}
+.footer{
+  position:relative;background:#10251c;
+  padding:62px 0 24px;color:#f5f3eb;
+}
+.footer:before{
+  content:"";position:absolute;top:0;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,#b34e3d 0%,#d8b66b 48%,#b34e3d 100%);
+}
+.footer-in{
+  display:grid;grid-template-columns:minmax(300px,1.1fr) minmax(360px,.9fr);
+  gap:clamp(48px,8vw,120px);align-items:start;
+}
+.footer-brand-block{max-width:480px}
+.footer-school{height:auto;min-height:0;margin:0 0 26px}
+.footer-school .school-logo{
+  width:58px;height:58px;max-width:58px;max-height:58px;
+  border-radius:50%;object-fit:contain;background:#fff;padding:5px;
+}
+.footer .brand{display:inline-flex}
+.footer .brand-mark{width:40px;height:40px;font-size:12px}
+.footer .brand strong{font-size:19px}
+.footer .brand small{font-size:8px}
+.footer-description{
+  max-width:410px;margin:20px 0 0!important;
+  color:#bdc9bf;font-size:13px;line-height:1.8;
+}
+.student-credit{
+  display:flex;flex-wrap:wrap;align-items:center;gap:7px 13px;
+  margin:22px 0 0!important;padding:17px 0 0;
+  border-top:1px solid rgba(255,255,255,.13);
+  color:#aebdb1;font-size:12px;
+}
+.student-credit a{color:#f2eee2}
+.instagram-handle{color:#dfc17d;font-size:12px}
+.footer-links{
+  display:grid;grid-template-columns:repeat(2,minmax(130px,1fr));
+  gap:0 34px;align-content:start;padding-top:5px;
+  color:#d2dbd3;font-size:12px;
+}
+.footer-links:before{
+  content:"NAVEGUE PELO PROJETO";grid-column:1/-1;
+  display:block;margin-bottom:17px;color:#dfc17d;
+  font-size:9px;font-weight:700;letter-spacing:2px;
+}
+.footer-links a{
+  display:block;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.11);
+  transition:color .2s ease,padding-left .2s ease;
+}
+.footer-links a:hover{color:#e4c77e;padding-left:5px}
+.copyright{
+  margin-top:42px;padding-top:18px;
+  border-top:1px solid rgba(255,255,255,.14);
+  color:#91a397;font-size:10px;letter-spacing:.045em;
+}
+@media(max-width:1120px){
+  .header{height:78px}
+  .header-in{width:calc(100% - 44px)}
+  .menu{display:block}
+  .nav{
+    display:none;position:absolute;top:78px;left:0;right:0;height:auto;
+    margin:0;padding:12px 24px 20px;background:#142b21;
+    box-shadow:0 18px 28px rgba(10,25,18,.2);
+    flex-direction:column;align-items:stretch;gap:0;
+    border-top:1px solid rgba(255,255,255,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{height:auto;padding:13px 3px;border-bottom:1px solid rgba(255,255,255,.1);font-size:12px}
+  .nav a.active:after{display:none}
+}
+@media(max-width:760px){
+  .header{height:72px}
+  .header-in{width:calc(100% - 34px)}
+  .brand-mark{width:39px;height:39px}
+  .brand strong{font-size:17px}
+  .nav{top:72px}
+  .footer{padding:48px 0 22px}
+  .footer-in{grid-template-columns:1fr;gap:35px}
+  .footer-school{margin-bottom:20px}
+  .footer-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px;padding-top:0}
+  .footer-links:before{margin-bottom:10px}
+  .copyright{margin-top:30px;line-height:1.7}
+}
