@@ -52,3 +52,44 @@ body:has(> .header) .hero{min-height:680px}
 .hero h1{max-width:760px;text-wrap:balance}
 .hero p{max-width:590px}
 @media(max-width:760px){body:has(> .header) .hero{min-height:610px}.hero h1{font-size:clamp(2.7rem,12vw,4.2rem)}}
+
+
+
+/* REFINAMENTO VISUAL — contraste, fotografia e composição editorial */
+.card{color:var(--ink);background:#fffefa}
+.card h3,.card h4{color:#202c25}
+.card p,.card li{color:#5e6b61}
+.section.dark .card{background:#fffefa;color:#202c25}
+.section.dark .card h3,.section.dark .card h4{color:#202c25}
+.section.dark .card p,.section.dark .card li{color:#5e6b61}
+.student-name-link{color:#f3f1e8;text-decoration:none}
+.student-name-link:hover{color:#e0c37f;text-decoration:underline;text-underline-offset:4px}
+.student-name-link:focus-visible,.text-link:focus-visible{outline:2px solid #d8b66b;outline-offset:5px}
+.photo-story{width:min(1320px,calc(100% - 9vw));margin:0 auto 35px;display:grid;grid-template-columns:1.08fr .92fr;align-items:stretch;background:#e8ebe2}
+.photo-story-image{min-height:470px;overflow:hidden}
+.photo-story-image img{width:100%;height:100%;min-height:470px;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.photo-story:hover .photo-story-image img{transform:scale(1.035)}
+.photo-story-copy{padding:clamp(32px,5vw,76px);align-self:center}
+.photo-story-copy h2{font-size:clamp(2rem,3.6vw,3.35rem);margin-bottom:22px}
+.photo-story-copy h2 em{font-style:normal;color:var(--red)}
+.photo-story-copy p{max-width:510px;font-size:14px}
+.text-link{display:inline-flex;gap:24px;align-items:center;margin-top:15px;color:var(--red);font-size:12px;font-weight:700;letter-spacing:.04em;border-bottom:1px solid #b54c3e;padding-bottom:7px}
+.wide-photo-section{height:clamp(330px,43vw,570px);position:relative;overflow:hidden;background:#172f24}
+.wide-photo-section:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,31,22,.64),rgba(12,31,22,.08) 75%)}
+.wide-photo-section>img{width:100%;height:100%;object-fit:cover;object-position:center 52%;filter:saturate(.82)}
+.wide-photo-caption{position:absolute;z-index:1;left:max(4.5vw,calc((100vw - 1180px)/2));bottom:clamp(28px,5vw,65px);max-width:620px;color:white}
+.wide-photo-caption span{font-size:9px;letter-spacing:2.6px;color:#e4c77e;font-weight:800}
+.wide-photo-caption p{margin:13px 0 0;color:#fff;font:600 clamp(1.25rem,2.5vw,2rem)/1.35 var(--display)}
+/* Cards deixam de parecer uma sequência de caixas idênticas */
+.grid{gap:22px;align-items:stretch}
+.grid .card{border:0;border-bottom:2px solid #d8b66b;box-shadow:0 12px 34px rgba(23,47,36,.055);padding:clamp(24px,2.7vw,36px);transition:transform .35s,box-shadow .35s}
+.grid .card:hover{transform:translateY(-5px);box-shadow:0 22px 48px rgba(23,47,36,.11)}
+.section.dark .grid .card{background:#fffefa}
+@media(max-width:760px){
+ .photo-story{width:calc(100% - 40px);grid-template-columns:1fr;margin-bottom:15px}
+ .photo-story-image,.photo-story-image img{min-height:280px;height:280px}
+ .photo-story-copy{padding:32px 25px}
+ .wide-photo-section{height:350px}
+ .wide-photo-caption{left:22px;right:22px;bottom:25px}
+}
+@media(prefers-reduced-motion:reduce){.photo-story-image img,.grid .card{transition:none}}
