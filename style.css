@@ -343,3 +343,10 @@ body:has(> .header) .hero{min-height:680px}
 @media(prefers-reduced-motion:reduce){.header .nav a,.footer-social a,.footer-nav-columns a{transition:none}}
 
 /* Identidade visual atualizada: verde-limão inspirado na referência enviada. */
+
+/* Redução do espaço vertical entre seções, mantendo respiro editorial */
+.section{padding-top:54px;padding-bottom:54px}
+.intro{padding-top:62px;padding-bottom:52px;gap:54px}
+.section-head{margin-bottom:27px}
+.grid{gap:15px}.card{padding:23px}
+@media(max-width:760px){.section{padding-top:38px;padding-bottom:38px}.intro{padding-top:42px;padding-bottom:36px;gap:28px}.section-head{margin-bottom:22px}.grid{gap:12px}.card{padding:19px}}
