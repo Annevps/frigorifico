@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#061b10"/><path d="M43 16H29a16 16 0 1 0 14 24" fill="none" stroke="#a6ed00" stroke-width="6" stroke-linecap="round"/><text x="31" y="39" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#fff">CC</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<rect width="64" height="64" rx="14" fill="#123426"/>
+<circle cx="32" cy="32" r="27" fill="none" stroke="#a6ed00" stroke-width="2.5"/>
+<path d="M17 20 8 14l3 14 8 4M47 20l9-6-3 14-8 4" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<path d="M18 24c1-7 7-11 14-11s13 4 14 11l-3 19c-1 7-6 11-11 11s-10-4-11-11z" fill="#fff"/>
+<path d="M23 30c-4-3-7 0-6 5 1 4 4 6 8 5m16-10c4-3 7 0 6 5-1 4-4 6-8 5" fill="none" stroke="#123426" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="32" cy="42" rx="9" ry="6" fill="#123426"/>
+<path d="M28 42q4-3 8 0M29 47h6" fill="none" stroke="#a6ed00" stroke-width="2" stroke-linecap="round"/>
+<path d="M24 18q-3-8-8-7 1 8 8 11m16-4q3-8 8-7-1 8-8 11" fill="#fff"/>
+</svg>
