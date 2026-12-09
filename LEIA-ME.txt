@@ -1,26 +1,23 @@
-CARLOS CHAGAS — DO CAMPO À CHINA
-
-COMO ABRIR
-1. Abra index.html no navegador ou publique a pasta em sua hospedagem.
-2. Use o menu para navegar pelas cinco páginas.
+CARLOS CHAGAS — DO CAMPO AO MUNDO
 
 PÁGINAS
-- index.html: apresentação do tema e indicadores.
-- como-funciona.html: habilitação, inspeção, cadeia produtiva, rebanho e exportações.
-- beneficios.html: oportunidades, patrimônio material e imaterial, Folia de Reis e riscos.
-- territorio.html: contexto territorial e relações entre as escalas local, regional e internacional.
-- fontes.html: referências, entrevista e conclusão.
-
-PERSONALIZAÇÃO DA LOGO
-Coloque a imagem da escola em uma pasta chamada img, na raiz do site, com o nome logo-escola.png. O espaço já está reservado no rodapé de todas as páginas.
-
-CRÉDITO DO ALUNO
-Anne Vitória — Instagram: https://www.instagram.com/anne.vitoriaps/
+- index.html: apresentação da habilitação da unidade da Supremo Carnes e perguntas frequentes.
+- como-funciona.html: cadeia produtiva, inspeção, habilitação e certificação.
+- beneficios.html: oportunidades, impactos possíveis, dados e riscos.
+- patrimonio-material.html: memória ferroviária e referências materiais documentadas em Carlos Chagas.
+- patrimonio-imaterial.html: Folia de Reis e saberes culturais locais.
+- territorio.html: contexto territorial de Carlos Chagas e do Vale do Mucuri.
+- fontes.html: notícias explicadas, referências oficiais e três estudos acadêmicos.
 
 TECNOLOGIA
-HTML semântico, CSS e JavaScript separados, navegação responsiva, metadados básicos de SEO e animações de entrada com respeito à preferência por movimento reduzido.
+HTML, CSS e JavaScript separados; navegação responsiva; metadados SEO e Open Graph; dados estruturados Schema.org; sitemap.xml e robots.txt; animações leves com respeito à preferência por movimento reduzido.
 
-OBSERVAÇÕES
-- A entrevista é um modelo em branco e deve ser preenchida após conversar com uma pessoa real.
-- Os dados e suas ressalvas metodológicas foram mantidos conforme a pesquisa.
-- O espaço da logo espera o arquivo da escola; não substitua por uma marca inventada.
+CRÉDITO DE AUTORIA
+As páginas HTML atuais identificam Ana Liz Gomes como autora e direcionam para https://www.instagram.com/liwzjk_/. O crédito foi preservado nesta revisão, sem substituição por outro nome. A confirmação final da autoria deve ser feita pela responsável pelo trabalho.
+
+CRITÉRIOS EDITORIAIS
+- Não inventar dados, entrevistas, bens tombados ou falas.
+- Distinguir inventário de tombamento e registrar a data das fontes históricas.
+- Separar dados municipais de indicadores nacionais.
+- Apresentar efeitos econômicos como possibilidades, não garantias.
+- Consultar as fontes originais antes de atualizar números ou situações locais.
