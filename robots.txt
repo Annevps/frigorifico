@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://frigorifico-ochre.vercel.app/sitemap.xml
