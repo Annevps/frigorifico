@@ -350,3 +350,8 @@ body:has(> .header) .hero{min-height:680px}
 .section-head{margin-bottom:27px}
 .grid{gap:15px}.card{padding:23px}
 @media(max-width:760px){.section{padding-top:38px;padding-bottom:38px}.intro{padding-top:42px;padding-bottom:36px;gap:28px}.section-head{margin-bottom:22px}.grid{gap:12px}.card{padding:19px}}
+
+
+/* MENU PRINCIPAL — tipografia ampliada para melhor leitura */
+.header .nav a{font-size:13px}
+@media(max-width:1120px){.header .nav a{font-size:14px}}
